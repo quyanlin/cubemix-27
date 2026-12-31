@@ -1,0 +1,64 @@
+{
+  "primary26": {
+    "quarter": {
+      "at_lower_peak": 103685,
+      "last_floor": 292065086709055858729401866304407827,
+      "last_upper": 292065086730671152393839176877206744,
+      "n": 104448,
+      "peak_floor": 2392071134978900463818553818027675755,
+      "peak_upper": 2392071135158290389535710695961725175,
+      "threshold": "0.250000"
+    },
+    "two": {
+      "adjacent": {
+        "at_lower_peak": 103685,
+        "last_floor": 5055842574109,
+        "last_upper": 5055842574330,
+        "n": 104448,
+        "peak_floor": 19953902479958,
+        "peak_upper": 19953902480845,
+        "threshold": "0.259083"
+      },
+      "endpoint": {
+        "at_lower_peak": 103685,
+        "last_floor": 5077806747572,
+        "last_upper": 5077806747793,
+        "n": 104448,
+        "peak_floor": 20042661692380,
+        "peak_upper": 20042661693271,
+        "threshold": "0.259082"
+      }
+    }
+  },
+  "upper27": {
+    "quarter": {
+      "at_lower_peak": 4661,
+      "last_floor": 152887604757667,
+      "last_upper": 152887604764367,
+      "n": 4672,
+      "peak_floor": 198840465289708,
+      "peak_upper": 198840465298414,
+      "threshold": "0.250000"
+    },
+    "two": {
+      "adjacent": {
+        "at_lower_peak": 4661,
+        "last_floor": 15358124407480,
+        "last_upper": 15358124408145,
+        "n": 4672,
+        "peak_floor": 19996612306180,
+        "peak_upper": 19996612307045,
+        "threshold": "0.249472"
+      },
+      "endpoint": {
+        "at_lower_peak": 4661,
+        "last_floor": 15424637331814,
+        "last_upper": 15424637332482,
+        "n": 4672,
+        "peak_floor": 20083191834429,
+        "peak_upper": 20083191835297,
+        "threshold": "0.249473"
+      }
+    }
+  }
+}

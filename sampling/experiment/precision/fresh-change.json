@@ -1,0 +1,33 @@
+{
+  "batches": [
+    "c",
+    "u01"
+  ],
+  "groups": 576,
+  "intervals": [
+    {
+      "level": 40,
+      "lower": "0.0125",
+      "noncoverage": "1/20",
+      "upper": "0.0798"
+    },
+    {
+      "level": 200,
+      "lower": "0.0049",
+      "noncoverage": "1/100",
+      "upper": "0.0874"
+    },
+    {
+      "level": 2000,
+      "lower": "-0.0052",
+      "noncoverage": "1/1000",
+      "upper": "0.0973"
+    },
+    {
+      "level": 10000000000000,
+      "lower": "-0.0859",
+      "noncoverage": "1/5000000000000",
+      "upper": "0.1040"
+    }
+  ]
+}

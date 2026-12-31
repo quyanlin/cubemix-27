@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the version of these materials used."
+title: "Rubik's Cube Scrambling: 3, 9, and 27"
+type: software
+authors:
+  - family-names: "Qu"
+    given-names: "Yanlin"
+keywords:
+  - Rubik's Cube
+  - mixing time
+  - Markov chains
+  - spectral gap
+  - Monte Carlo
+  - Lean

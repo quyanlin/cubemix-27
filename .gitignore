@@ -1,0 +1,14 @@
+# Generated files only. The numerical .out and .log files are data.
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.lake/
+*.olean
+*.ilean
+*.trace
+/spectral/work/
+/sampling/experiment/work/
+/sampling/figure/work/
+/sampling/figure/redrawn*.pdf
+/sampling/figure/redrawn*.png

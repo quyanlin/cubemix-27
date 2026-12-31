@@ -1,0 +1,9 @@
+# Precision extension for the quarter threshold
+
+The two estimands are the original primary lower mean at 26 and the original follow-up upper mean at 27. Retain every archived observation in its original order. Keep the search, predictor, centering rules, stake grids and directed rounding fixed. Nothing from the TV curve enters these estimates.
+
+Append 55,296 independent lower pairs. Generate batch c with 4,096 pairs, then batch d with 51,200 pairs. In c, all 512 successive groups of eight uniform members enter the full upper experiment. This gives 104,448 lower observations and 4,608 upper observations in total. Batch d requires only the original blinded root search. No observations are selected or dropped according to the outcome. The original a and b remain unchanged.
+
+The precision target is sample SD divided by the square root of the number of independent pairs or groups, at most 0.0018 separately. Check once each planned stream has finished. If a stream misses its target, add 64 complete groups at a time for the upper mean, using consecutive groups of the d uniform members in their original order, or 2,048 new independent pairs at a time for the lower mean. Stop at the first scheduled precision check meeting the target. Do not add samples to increase the number of nines. Never stop early based on a mean or its distance to the threshold.
+
+Report both the initial planned readout and the final readout. The original nonnegative mixture processes allow monitoring. Use their conservative integer lower enclosures. For the simultaneous confidence statement use equal noncoverage budgets for the lower and upper one-sided limits. Report the largest integer k for which both limits clear 1/4 at simultaneous confidence 1 - 10^(-k-2). The percentage has k digits of nine after the decimal. Include a separate check using only the final product in each stream. No normal extrapolation is used to substantiate a high-confidence statement.

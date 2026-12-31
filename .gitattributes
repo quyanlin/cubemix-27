@@ -1,0 +1,16 @@
+# Preserve archived bytes, including line endings of the numerical inputs.
+* -text
+*.xz binary
+*.gz binary
+*.npz binary
+*.pdf binary
+*.png binary
+*.dat -diff
+*.rational -diff
+*.out -diff
+*.values -diff
+*.labels -diff
+*.ext -diff
+*.in -diff
+*.cheap -diff
+*.choice -diff

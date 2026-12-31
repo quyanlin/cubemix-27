@@ -1,0 +1,9 @@
+# Fresh-data check of the quarter threshold
+
+This plan was written locally while the additional requests for batch b were still being solved. Only a and b then existed. The primary and follow-up protocols are unchanged. This check is intended to distinguish evidence which uses b from evidence obtained with inputs generated entirely after the follow-up protocol was specified.
+
+Use the original sampling design for each new batch, starting with c and continuing in alphabetical order. For this check start the primary 26-step lower test and the follow-up 27-step upper test again at one, with the identical formulas, equal-weight mixtures of stakes and conservative rounding. Discard the first 49,152 pairs and the first 4,096 follow-up groups for this check only. For each subsequent pair or group use the exact same observation that enters the corresponding original stream. Do not sort or select observations. Inspect the running maxima in this new ordered stream.
+
+Test at one quarter. Call the fresh-data check successful only if both mixtures of products have crossed 1,000, possibly at different prefixes. For any incorrect conclusion that the mixing time is 27, at least one designated null hypothesis is true. Under the protocol assumptions its chance of ever crossing is at most 0.001, conditionally on the information through batch b. Additional batches and inspection are allowed. If the check is unfinished, report what was observed.
+
+This check does not change either original test. All fresh data still enter the cumulative readouts. The checks therefore overlap. Do not multiply evidence or confidence levels from the two readouts. Report the fresh result separately. The additional 0.001 budget applies only to this check. The eight original tests retain their separate budgets. Local file hashes record the specification, without certifying its date.

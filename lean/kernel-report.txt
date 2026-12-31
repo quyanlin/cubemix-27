@@ -1,0 +1,122 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+e0f7390c3851432844f41ba1be5ea704f22e51056ff7e088c23f028a1df6cbda Cube/Geometry.lean
+5c7b74607b19f71e7bc5ecfe5eb35ccdabbd1c441660b74a1924f637eb38eedf Cube/Walk.lean
+948308f3e376dbc2dc0a2b282d0c839a490a5501bf70ba04be772aa76027effb Cube/StickerTables.lean
+9782191edf3c223578d5440c1c612dbbc698297d6edbddb8fc10156a66b607b9 Cube/Stickers.lean
+141d14fd81b88090d93876cd222b60edd6ceec6a6adda33d7620d4cc0972bdac Cube/Averages.lean
+f7b5587d0b76dbda48caf23a6f7d5c2987dd76270e434bb14f80fa59f7777ae7 Cube/Branch.lean
+276a9834ebef0e43cee947bd010355f86315e761dc922d30034bf3e8f6d59d2d Cube/Projections.lean
+4161c95e246e8cdb40b29ee00734f7e430c31dd0ebaa864b8d43f04cf54c5a0c Cube/Quadratic.lean
+c35169e425077f9fe8677ec6050f8b1645659e052120d704ed78a1e87174e4fc Cube/Harmonic.lean
+b7be2be9f8f76c7295c952ee3aabfe01fe3e44f06777090a11dffec79c44dc11 Cube/Comparison.lean
+f325f572e5e48e0e925beb56da8307010173cbfabb9810439397adabf8c8010d Cube/Regular.lean
+79c5641522d27be43b47c9af11a5dfdac7fa30c914b85afcc0371f762f3f1030 Cube/Hilbert.lean
+173b8a97217df3037dbd38cb74306ecbb297ed2f38e0fe53b898cce400b4181a Cube/Hermite.lean
+c56e552327a704a02e316a1f00b6fb178598d25d984dc0444dbc8f3ae24dc336 Cube/Interpolation.lean
+27bcc1385974ede258a52ea93773f0cf87270772a2abe7e9bc73f46542a5d1c8 Cube/Chebyshev.lean
+7e0b7c102a6b2a1560d0c34e510c1f97fce9f5bc28bd8a4fbf79fa075f0036f9 Cube/Filter.lean
+49280cf642d833e9d3e1791c22275941391f5af96e4451171447f73050691636 Cube/Grid.lean
+46d2dd4b91870cabf8ab6ddeaa2ba376d8b8e5ecea19a34cada0c30077dbcb3c Cube/Orbits.lean
+e2b11d5c4947d59baee3d2d446985b6c53f7a7852ae38fade9652d96f03b9ca0 Cube/IntegerStep.lean
+be467756bcd2de5d7921bb353c4dd9e4482fbd3161be498e97134adca67ab30e Cube/Moments.lean
+642425fdc4de4981c8a68bc8820dbfcfe316c8db153c455186b6769282f7a26f Cube/TwoGroup.lean
+41fc6c351771b95baf8470d55a5edf360eaf63b2485704ab13f218bebce0b0c9 Cube/Gram.lean
+5abf925bec1ed00145010598ebb514e90e60e1d098c836d6eb331350b53a8beb Cube/Approximation.lean
+fc7e1edadbcf49f278ce1f0f6800d151fd4bc4ee4edeaa4bcc336a0439bd276b Cube/Restriction.lean
+e0c6c1559181ed2ce6360688d7e528d7435809569afdb376089ed4585d1ccddf Cube/Transfer.lean
+1a15738ea41473d1a55b30767eaa90dc5587a60d7263b038d7ae82e2cae50dbb Cube/Columns.lean
+e8721d8ad4a94e31458e0bdd74fae29a74a5a104a2b1ba73d6504fbf378b036f Cube/Subtractions.lean
+6fad3127a3a88ec86292565e8eb9ebb2eb3b71fa759214f7ef0841c97cf1f015 Cube/Returns.lean
+979c9899fe8cb6163088df4a85c4780b5a6ab7be5d29f359c1e82aa6f419119d Cube/Characters.lean
+81c9bd74530434434689958a72d0b46e413729d43cad4c86280ab753f048ef99 Cube/Extensions.lean
+191e471752e141c356d79e1c40745c56a5efaed50e213423016a2167090b94f6 Cube/Symmetry.lean
+9d3c9d83d4e591983f777f131e48849751bee7f08ab3373c8872dd872a6889e8 Cube/Relabel.lean
+cb555bcce5820fcf1a37da52e21e2b01995ab403d74b8b7df799b8097f2333f3 Cube/FourFaces.lean
+9ddf6a3e80777e3e79a8e65f0f1ed9102df149181e030688e16534fd58cefde1 Cube/Blocks.lean
+7eaad76b33ad027414d321ba79f105c3e07ee4de5aee3d2cf1971e8e23b0dde7 Cube/Distance.lean
+1b2099a6cca193555195fdea3c6b5d042b340cccb46f5c17f228bb01933b5216 Cube/TheNine.lean
+c7ae04d222bd20513889843d4f465d49e48da9344a7c1702323a714f537b6188 Cube/Moves.lean
+8eb35b74fe5d6d093e391949648876681f42a1a38e1fffee204f8b2b8c938c9c Cube/Reduction.lean
+eda77b81cbae0de83ac032d43ce2a1d95d74d1268e2c2846fb2bea6a1eb44511 Cube/Weights.lean
+8610565459e645845e77bf876255ca6cd391ced93bdacace3fda0e52dd81b79e Cube/Shapes.lean
+77bbcfce75d298150f9adaadd40f9b8e0f6e688331c64ce38027018d9a9e9cca Cube/Variation.lean
+2b36a5e3aea5e1b16a5c2043429fce650e423b6cefe10a02a367f9ae4c1e00b9 Cube/Search.lean
+69e8cfc8b7e644c2017f157184082175ce150278b4acd15bdbc5579881c87cb2 Cube/TheTwentySeven.lean
+408f6e31b850bb8a60ff6fed5544ee9f78a8dae0082b2c0385ef986d2798e03e Cube/LowerObservation.lean
+86b0672ccc74d83d28a1935f8c8adf92a8f5bc03f8bfb1286aa594ec0b83bcbd Cube/Shortcut.lean
+363d85abc31351e8bf976464c831c90e7100a1ec08581b0bfa8413630c3395fb Cube/UpperObservation.lean
+623b6948ac03203c44f01a046ac5c694398380ae7f7777747b814353910dab4e Cube/Link.lean
+033081a8f40da3c0adf322b9846fea5992b4036f49028a278082b610a7594b96 Cube.lean
+925cd697dc41c97d49a1aa822c404052a63bc5ff7527d93baea084dfaa30b118 Audit.lean
+Rubik.score_witness : ∃ u, u ≠ 0 ∧ Rubik.walk u = (8 / 9) • u
+Rubik.spectral_radius (C : Rubik.SpectralCertificate) : IsGreatest Rubik.nontrivialSpectrum (8 / 9)
+Rubik.theNine (C : Rubik.SpectralCertificate) :
+  Filter.Tendsto Rubik.rootTV Filter.atTop (nhds (8 / 9)) ∧
+    1 - limUnder Filter.atTop Rubik.rootTV = 1 / 9 ∧ Rubik.gap⁻¹ = 9
+Rubik.lower26 (S : Rubik.Search) : Rubik.L26 S ≤ Rubik.d 26
+Rubik.upper27 {S : Rubik.Search} (P : Rubik.Protocol S) : Rubik.d 27 ≤ Rubik.U27 P
+Rubik.crossing {S : Rubik.Search} {P : Rubik.Protocol S} (hl : 1 / 4 < Rubik.L26 S) (hu : Rubik.U27 P ≤ 1 / 4) :
+  IsLeast {n | Rubik.d n ≤ 1 / 4} 27
+Rubik.H_mean (S : Rubik.Search) (g : Rubik.Reduction.Shape → ℝ) {P : Rubik.Law} {w : P.Ω → Rubik.Raw 26}
+  {x : P.Ω → Rubik.G} (hw : P.UniformOn w) (hx : P.UniformOn x) : (P.E fun i => Rubik.H S g (w i) (x i)) = Rubik.L26 S
+Rubik.V_mean {S : Rubik.Search} (P : Rubik.Protocol S) (C : Rubik.Controls S) (B : Rubik.Sampling)
+  (exc : ∀ (x : Rubik.G), (P x).Exchangeable) : (B.law.E fun w => Rubik.averageV P C (B.panel w)) = Rubik.U27 P
+Rubik.lower_observation (S : Rubik.Search) (g : Rubik.Reduction.Shape → ℝ) {B : Rubik.Law} {w : B.Ω → Rubik.Raw 26}
+  {x : B.Ω → Rubik.G} (hw : B.UniformOn w) (hx : B.UniformOn x) :
+  (B.E fun i => Rubik.H S g (Rubik.reverseRaw (w i)) (x i)) ≤ Rubik.d 26
+Rubik.upper_observation {S : Rubik.Search} (P : Rubik.Protocol S) (C : Rubik.Controls S) (B : Rubik.Sampling)
+  (exc : ∀ (x : Rubik.G), (P x).Exchangeable) : Rubik.d 27 ≤ B.law.E fun w => Rubik.averageV P C (B.panel w)
+'Rubik.Stickers.actual_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Stickers.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Stickers.generated_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.majorant_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Grid.half_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Grid.pair_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Grid.real_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Grid.logged_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Grid.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Grid.actual_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Grid.operator_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Orbits.Data.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.P_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.d_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.SpectralCertificate.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.spectral_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.tv_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.theNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.ReturnTable.moment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.HomOn.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Labels.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.p_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.antitone_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Reduction.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Reduction.round_trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Reduction.weight_from_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Reduction.weight_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.max_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.L26_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.prefix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Design.tilde_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Design.skip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.lower26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.upper27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.theTwentySeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.edge_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.sampled_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.H_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.H_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Shortcut.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Design.Z_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.Sampling.adjust_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.V_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.V_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.lower_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubik.upper_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 48 declarations. Only standard Lean axioms were used.
+0e8d5f4b6b47c1ea03d5079664cc57d10ead33a8ed7d8d7ff39995f5d4de139e Tools/Kernel.lean
+Identical equation theorems coalesced: 1.
+Kernel replay input: 49 local modules, 2015 declarations, 1213 theorems, 1765 non-theorem unsafe or partial entries skipped.
+Kernel replay passed. No local module was pre-imported.
+Clean build passed for 49 Lean proof and audit files.
